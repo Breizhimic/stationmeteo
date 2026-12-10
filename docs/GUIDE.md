@@ -76,7 +76,7 @@ http://meteo.local:8081
 3. Clique sur **"Permit join (All)"**
 
 4. Pour chaque capteur SNZB-02WD :
-   - Ouvre le compartiment batterie avec la pin
+   - Ouvre le compartiment batterie avec l'épingle
    - Appuie **5 secondes** sur le bouton jusqu'à ce que l'écran clignote
    - Attends 10-20 secondes que le capteur apparaisse dans Zigbee2MQTT
    - Note le nom automatiquement donné (ex: `0x00158d0001234567`)
@@ -193,7 +193,7 @@ Services système :
 | Temp. + Hygro intérieur | SNZB-02WD | En temps réel (ZigBee) |
 | Batterie + Signal capteurs | SNZB-02WD | En temps réel |
 | Météo actuelle + 2 périodes à venir (Matin / Après-midi / Soir, roulantes selon l'heure) | Open-Meteo | Toutes les 15 min |
-| Prévisions J+1 à J+7 (tranches matin/aprem/nuit) | Open-Meteo | Toutes les 15 min |
+| Prévisions J+1 à J+7 (tranches matin/après-midi/nuit) | Open-Meteo | Toutes les 15 min |
 | Détail horaire d'un jour (courbe température + précipitations) | Open-Meteo | Au clic sur une carte |
 
 ---
